@@ -1,6 +1,25 @@
-node_modules
-dist
+# Node
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# Replit
+.replit
+.local/
+*.bin
+*.json
+
+# System
 .DS_Store
-server/public
-vite.config.ts.*
-*.tar.gz
+Thumbs.db
+
+# Logs and misc
+*.log
+*.tmp
+*.bak
+
+# IDE
+.vscode/
+.idea/
