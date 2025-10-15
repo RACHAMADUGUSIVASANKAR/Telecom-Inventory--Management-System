@@ -1,0 +1,89 @@
+Prompt for Replit Project: Telecom Inventory Management System
+
+Project: Telecom Inventory Management System (TIMS)
+
+Objective:
+Design and prototype a web application to manage the inventory of telecom products and services efficiently, incorporating the following requirements:
+
+Functional Requirements
+User Management:
+
+Authentication (login/logout) and role-based access (Admin, Manager, Staff)
+
+Add, edit, delete users
+
+Product Management:
+
+Add, edit, delete products (product code, name, category, description, quantity, price)
+
+Transactional stock management (in/out, view history)
+
+Low stock notifications
+
+Supplier Management:
+
+Add, edit, delete supplier information
+
+Link suppliers with products
+
+Track order history
+
+Inventory Monitoring:
+
+Dashboard for current stock levels
+
+Alerts for low/out-of-stock and overdue orders
+
+Search & Filter:
+
+Search/Filter products and suppliers by name, category, status, etc.
+
+Import/Export:
+
+Import/export inventory data with CSV/Excel
+
+Tech Stack
+Frontend: React.js, Angular, or Vue.js
+
+Backend: Node.js (Express), Django, or Flask
+
+Database: MySQL or PostgreSQL
+
+Authentication: JWT/OAuth2
+
+Setup Instructions
+Initialize a modern frontend using npx create-react-app (or Angular/Vue equivalents).
+
+Setup backend REST API with chosen framework (Express, Django REST, etc.)
+
+Design and implement your database schema (Users, Products, Suppliers, Transactions).
+
+Connect frontend and backend via API calls.
+
+Implement authentication & role-based permissions.
+
+Add main features: CRUD operations, dashboards, alerts, filtering.
+
+Import sample data from provided Excel/CSV for inventory.
+
+Nice-to-have Features
+Automatic demand forecasting
+
+Downloadable reports/dashboard widgets
+
+Responsive mobile layout
+
+Evaluation Criteria:
+
+Functionality (30%), Technical Implementation (20%), UI/UX (20%), Creativity (15%), Presentation (10%), Team Collaboration (5%)
+
+Dataset:
+Use InventoryDataSet.xlsx as a starting point for sample data.
+
+Get started by creating:
+
+The front-end interface for Products, Suppliers, and Inventory Dashboard.
+
+The back-end endpoints for user, product, and supplier management.
+
+A responsive design that works on desktop and mobile
